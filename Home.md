@@ -1,6 +1,10 @@
 <!-- Side navigation -->
 <html>
 
+<head>
+<link type="text/css" rel="stylesheet" href="css.css" />
+</head>
+
 <div class="sidenav">
   <a href="#">About</a>
   <a href="#">Services</a>

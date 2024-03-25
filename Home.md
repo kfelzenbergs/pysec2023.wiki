@@ -2,7 +2,7 @@
 <html>
 
 <head>
-<link type="text/css" rel="stylesheet" href="css.css" />
+<link type="text/css" rel="stylesheet" href="/css.css" />
 </head>
 
 <div class="sidenav">
